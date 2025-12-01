@@ -62,12 +62,12 @@ export function AboutHero() {
             className="flex flex-wrap gap-8 mt-12"
           >
             <div className="bg-white/5 backdrop-blur-sm rounded-xl p-6 border border-white/10">
-              <div className="text-3xl font-bold gradient-text mb-2">2008</div>
-              <div className="text-neutral-300 text-sm">Established</div>
+              <div className="text-3xl font-bold gradient-text mb-2">Kuwait</div>
+              <div className="text-neutral-300 text-sm">Based Operations</div>
             </div>
             <div className="bg-white/5 backdrop-blur-sm rounded-xl p-6 border border-white/10">
-              <div className="text-3xl font-bold gradient-text mb-2">Global</div>
-              <div className="text-neutral-300 text-sm">Operations</div>
+              <div className="text-3xl font-bold gradient-text mb-2">Premier</div>
+              <div className="text-neutral-300 text-sm">Trading Company</div>
             </div>
             <div className="bg-white/5 backdrop-blur-sm rounded-xl p-6 border border-white/10">
               <div className="text-3xl font-bold gradient-text mb-2">Trusted</div>

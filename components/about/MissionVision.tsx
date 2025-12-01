@@ -22,15 +22,24 @@ export function MissionVision() {
                 <Target className="h-8 w-8 text-white" />
               </div>
               <h2 className="text-3xl font-bold mb-4">Our Mission</h2>
-              <p className="text-neutral-600 leading-relaxed mb-4">
-                To deliver exceptional oil and gas equipment and solutions that
-                empower our clients to operate safely, efficiently, and
-                sustainably in the energy sector.
-              </p>
-              <p className="text-neutral-600 leading-relaxed">
-                We are committed to building long-term partnerships through
-                reliability, quality, and unwavering customer support.
-              </p>
+              <ul className="text-neutral-600 leading-relaxed space-y-3">
+                <li className="flex items-start gap-2">
+                  <span className="text-primary-500 mt-1">•</span>
+                  <span>Exceed customer expectations in quality, delivery, and service</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-primary-500 mt-1">•</span>
+                  <span>Build long-term partnerships based on trust and mutual growth</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-primary-500 mt-1">•</span>
+                  <span>Embrace innovation and emerging technologies</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-primary-500 mt-1">•</span>
+                  <span>Promote environmental responsibility and workplace safety</span>
+                </li>
+              </ul>
             </div>
           </motion.div>
 
@@ -48,15 +57,10 @@ export function MissionVision() {
                 <Eye className="h-8 w-8 text-white" />
               </div>
               <h2 className="text-3xl font-bold mb-4">Our Vision</h2>
-              <p className="text-neutral-600 leading-relaxed mb-4">
-                To be the most trusted and innovative supplier of oilfield
-                solutions globally, setting new standards for quality, service,
-                and sustainability.
-              </p>
               <p className="text-neutral-600 leading-relaxed">
-                We envision a future where our solutions drive industry
-                advancement while contributing to a more sustainable energy
-                landscape.
+                To be the preferred supplier and service provider in Kuwait's
+                oil and gas industry—delivering excellence, innovation, and
+                value to all our clients and partners.
               </p>
             </div>
           </motion.div>
@@ -81,28 +85,30 @@ export function MissionVision() {
             <div className="grid md:grid-cols-2 gap-8">
               <div>
                 <p className="text-white/90 leading-relaxed mb-4">
-                  Founded with a vision to transform the oil and gas supply
-                  industry, Venture Oilfield Solutions has grown from a small
-                  trading company to a comprehensive solutions provider serving
-                  clients across multiple regions.
+                  Venture Oilfield Solutions W.L.L. is a premier retail and
+                  wholesale trading company based in Kuwait, specializing in the
+                  supply of high-quality industrial products and services for
+                  the oil and gas sector.
                 </p>
                 <p className="text-white/90 leading-relaxed">
-                  Our journey has been driven by our commitment to quality,
-                  innovation, and customer satisfaction, earning us the trust of
-                  industry leaders worldwide.
+                  With years of proven expertise, we are committed to delivering
+                  reliable solutions that meet the rigorous demands of our
+                  clients across construction, fabrication, instrumentation, and
+                  safety.
                 </p>
               </div>
               <div>
                 <p className="text-white/90 leading-relaxed mb-4">
                   Today, we offer an extensive range of products and services,
                   from drilling equipment to safety solutions, backed by a team
-                  of experienced professionals who understand the unique
-                  challenges of the energy sector.
+                  of skilled technicians with deep product knowledge and
+                  compliance with client specifications.
                 </p>
                 <p className="text-white/90 leading-relaxed">
-                  We continue to evolve, embracing new technologies and
-                  sustainable practices to meet the changing needs of our clients
-                  and the industry.
+                  Our dedicated fleet of trucks and trailers ensures efficient
+                  logistics, while our maintenance and testing services provide
+                  on-site and off-site support for operational integrity and
+                  safety.
                 </p>
               </div>
             </div>

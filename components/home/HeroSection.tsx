@@ -56,14 +56,14 @@ export function HeroSection() {
             <div className="space-y-4">
               <h1 className="font-display font-black leading-tight">
                 <span className="block text-neutral-900">
-                  Powering the
+                  Your Trusted Partner in
                 </span>
                 <span className="block gradient-text">
-                  Energy Sector
+                  Oilfield Supply & Services
                 </span>
               </h1>
               <p className="text-xl md:text-2xl text-neutral-600 leading-relaxed max-w-2xl">
-                Your trusted partner for premium oil and gas equipment, supplies, and comprehensive solutions in the energy industry.
+                Premier retail and wholesale trading company in Kuwait, delivering high-quality industrial products and services for the oil and gas sector.
               </p>
             </div>
 
